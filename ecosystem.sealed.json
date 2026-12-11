@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-multimodal-ide-platform",
+  "iv": "dUrlnJf9ipx0dwRn",
+  "authTag": "ShYMhbAmHKIGmlxidy3hMQ",
+  "ciphertext": "iujCzlJtvZbrbbOhsu-SZs2h6My1lu05kJIeFKMSPsoeoisKERXKR1B1Rr-_XH2LCmNAFfoFr7IVibVMSGUlf-7ng9_Yy77IBOHagd3dgll7BsiHRwUXTjegnO6tjMxXeVX1Qc6feGGOuWW_4kc07RsTMjNd0ct3avSvl_zN29sTkpSw4vJbffH46HISdKPNdqNeyxO8tKX1ZJRq6auLFYlPn98BRw6_bVUXjLUUDle7IOQeAmm2zxZZdF5GT7Q4_S1eDqSfSWCJQil3zghjKOtFXYXBPw9ayR80lumLmVxDOI9EtEf6VtoMLQ1b0EXSz-B2YDixrDYFxeDH19Rg05I1BG6n7OoQ3lGeBFC0PfRwi9KhQHXDRbHZGiF_WcUDMc1-zbV80ry87SR56mlaNWZH693sO0DyLXq4fLCxYcHakykXdhpbPSma5lTyDHwlmhNobwT4z6jWNZgW894u5C2tPp6s-5scEOeBxyWtR8k5Ldx48iqLmFa3AYiC6JEr_V6aOcCoFpgpGjHHNTnOZGtBZWdqph3s3t7zVwWZ0eCbq_HGgBY-zPWNGwUSVnJmI9hgFXYJHzPVUn5JJ2YOiR1vYtBcc25Wzvfq3dmxtNf5tg6Vma4Jlwq7q1zeukIMznSC2ZUi3q0AE-rtLgJvsy9zuunqjvm8On4nELc8Q1RnwJdS5EjTieKDPHaO8hYrUE4-4hIUDsBK2WwqbklAzxY3koHrNErWlkBZHPbePjqoboMwiHFJ54MIi7zTO-AlWzyi-jSO2A",
+  "encryptedAt": "2026-12-11T10:13:56.648Z"
+}
